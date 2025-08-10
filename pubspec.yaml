@@ -1,0 +1,47 @@
+name: way_for_ball_puzzle
+description: "Way For Ball Puzzle App"
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+homepage: https://www.andrioussolutions.com
+repository: https://github.com/AndriousSolutions/statex/tree/master/example
+
+version: 0.1.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  animated_text_kit: ^4.0.0
+  audioplayers: ^6.0.0
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.0.0
+  flutter_staggered_animations: ^1.0.0
+  flutter_staggered_grid_view: ^0.7.0
+  flutter_svg: ^2.0.0
+  lottie: ^3.0.0
+  rive: ^0.13.0
+  shared_preferences: ^2.0.0
+  state_extended: ^7.0.0
+  url_strategy: ^0.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/
+    - assets/lottie/
+    - assets/rive/
+    - assets/images/
+    - assets/images/tiles/
+    - assets/images/buttons/
+  fonts:
+    - family: Shizuru
+      fonts:
+        - asset: fonts/Shizuru/Shizuru-Regular.ttf
+    - family: Cairo
+      fonts:
+        - asset: fonts/Cairo/Cairo-Regular.ttf
